@@ -49,3 +49,4 @@ Menu:
 
 - Every response is written to disk immediately, so you can quit mid-survey and pick it up later.
 - `TMDB_movie_dataset_v11.csv` is third-party data and is subject to TMDB's terms.
+- `user_ratings.json` keys each film by its row index in the CSV you loaded, so re-downloading the daily export can silently re-point saved ratings at different films. Keep the same file, or re-rate after replacing it.
