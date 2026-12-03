@@ -6,7 +6,7 @@ No API keys, no server — just pandas, scikit-learn, and a 12-question conversa
 
 ## How it works
 
-1. **Build a feature space.** Genres, keywords, language, and status are run through TF-IDF (5,000 features). Runtime, vote average, vote count, and release year are standard-scaled. The two matrices are hstacked into one sparse feature matrix.
+1. **Build a feature space.** Genres, keywords, language, and status are run through TF-IDF (5,000 features). Vote average, vote count, runtime, revenue, and release year are standard-scaled. The two matrices are hstacked into one sparse feature matrix.
 2. **Learn from you.** The survey shows the most popular movie it hasn't asked about yet — 12 rounds of "rate 1–10", "maybe", "won't watch", or "haven't seen". Every answer is saved to `user_ratings.json`, including the "haven't seen" ones, so the survey never repeats itself and can resume later.
 3. **Build a profile.** Positive ratings become a weighted centroid; a nearest-neighbours model turns that into similarity estimates against the whole catalog.
 4. **Rank.** Final score is `0.70 × recency + 0.20 × popularity + 0.10 × similarity`, so suggestions lean toward films you can actually find and talk about, filtered by your taste.
@@ -45,7 +45,6 @@ This repo merges two folders that were the same program at different points in i
 |---|---|---|
 | Scoring weights | 0.70 recency / 0.25 popularity / 0.05 similarity | 0.70 / 0.20 / 0.10 |
 | Genre + keyword tokens | Comma-separated strings fed to TF-IDF | Commas normalised to spaces, so each genre is a token |
-| Animation filter | Case-sensitive-ish `"Animation"` substring | Case-insensitive `animation` in genres or `animated` in keywords |
 | Undated releases | Year 1900 | Year 2025 |
 | Recommendations shown | 20 | 5 |
 
