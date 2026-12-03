@@ -1,6 +1,6 @@
 # Movie Recommender
 
-A content-based movie recommender that runs in your terminal. It learns your taste from a short adaptive survey, then ranks a TMDB catalog by a blend of similarity, recency, and popularity.
+A content-based movie recommender written in Python. It learns your taste from a short adaptive survey, then ranks a TMDB catalog by a blend of similarity, recency, and popularity.
 
 No API keys, no server — just pandas, scikit-learn, and a 12-question conversation.
 
@@ -20,7 +20,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Download `TMDB_movie_dataset_v11.csv` from [TMDB's daily export](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-daily-updated) and drop it in this folder, then:
+Download `TMDB_movie_dataset_v11.csv` from [TMDB's daily export](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-daily-updated) and drop it in this folder. Then start the program from a terminal:
 
 ```bash
 python main.py
