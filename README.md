@@ -2,16 +2,16 @@
 
 A content-based movie recommender written in Python. It learns your taste from a short adaptive survey, then ranks a TMDB catalog by a blend of similarity, recency, and popularity.
 
-No API keys, no server — just pandas, scikit-learn, and a 12-question conversation.
+No API keys, no server — just numpy, pandas, scipy, scikit-learn, and a 12-question conversation.
 
 ## How it works
 
 1. **Build a feature space.** Genres, keywords, language, and status are run through TF-IDF (5,000 features). Vote average, vote count, runtime, revenue, and release year are standard-scaled. The two matrices are hstacked into one sparse feature matrix.
-2. **Learn from you.** The survey shows the most popular movie it hasn't asked about yet — 12 rounds of "rate 1–10", "maybe", "won't watch", or "haven't seen". Every answer is saved to `user_ratings.json`, including the "haven't seen" ones, so the survey never repeats itself and can resume later.
+2. **Learn from you.** The survey opens with the most popular film you haven't rated, then asks about the unasked film closest to your current profile — 12 rounds of "rate 1–10", "maybe", "won't watch", or "haven't seen". Every answer is saved to `user_ratings.json`, including the "haven't seen" ones, so the survey never repeats itself and can resume later.
 3. **Build a profile.** Positive ratings become a weighted centroid; a nearest-neighbours model turns that into similarity estimates against the whole catalog.
 4. **Rank.** Final score is `0.70 × recency + 0.20 × popularity + 0.10 × similarity`, so suggestions lean toward films you can actually find and talk about, filtered by your taste. The five highest-scoring titles are printed with their release year.
 
-Filters: English-language, non-animated, non-adult, and anything you marked "won't watch".
+Filters: English-language, non-animated, non-adult, and anything you marked "won't watch"; recommendations also skip films you have already rated.
 
 ## Run it
 
