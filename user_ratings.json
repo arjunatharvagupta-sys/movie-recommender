@@ -1,0 +1,1394 @@
+{
+  "0": {
+    "title": "Inception",
+    "movie_idx": 0,
+    "preference": "maybe_like",
+    "rating": 8,
+    "watched": false,
+    "ts": "2025-09-01T12:13:17.894574Z"
+  },
+  "12": {
+    "title": "Iron Man",
+    "movie_idx": 12,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:21.145963Z"
+  },
+  "39": {
+    "title": "Thor",
+    "movie_idx": 39,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:24.515857Z"
+  },
+  "1": {
+    "title": "Interstellar",
+    "movie_idx": 1,
+    "preference": "rating",
+    "rating": 10,
+    "watched": true,
+    "ts": "2025-09-01T12:13:27.542846Z"
+  },
+  "82": {
+    "title": "The Maze Runner",
+    "movie_idx": 82,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:29.812360Z"
+  },
+  "93": {
+    "title": "Now You See Me",
+    "movie_idx": 93,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:13:33.399699Z"
+  },
+  "65": {
+    "title": "Gone Girl",
+    "movie_idx": 65,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:35.180590Z"
+  },
+  "53": {
+    "title": "Back to the Future",
+    "movie_idx": 53,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:13:37.808012Z"
+  },
+  "121": {
+    "title": "Black Swan",
+    "movie_idx": 121,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:49.329957Z"
+  },
+  "16": {
+    "title": "The Matrix",
+    "movie_idx": 16,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:51.702240Z"
+  },
+  "147": {
+    "title": "Passengers",
+    "movie_idx": 147,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:54.301060Z"
+  },
+  "109": {
+    "title": "Catch Me If You Can",
+    "movie_idx": 109,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:13:56.554627Z"
+  },
+  "2": {
+    "title": "The Dark Knight",
+    "movie_idx": 2,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:14:05.777915Z"
+  },
+  "10": {
+    "title": "Forrest Gump",
+    "movie_idx": 10,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-10T14:03:02.458844Z"
+  },
+  "5": {
+    "title": "Deadpool",
+    "movie_idx": 5,
+    "preference": "maybe_like",
+    "rating": 8,
+    "watched": false,
+    "ts": "2025-09-01T12:14:12.225966Z"
+  },
+  "85": {
+    "title": "Kingsman: The Secret Service",
+    "movie_idx": 85,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:14.682497Z"
+  },
+  "50": {
+    "title": "Ant-Man",
+    "movie_idx": 50,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T12:14:17.134187Z"
+  },
+  "134": {
+    "title": "A Quiet Place",
+    "movie_idx": 134,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T12:14:19.634373Z"
+  },
+  "69": {
+    "title": "Gladiator",
+    "movie_idx": 69,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:21.518615Z"
+  },
+  "8": {
+    "title": "Guardians of the Galaxy",
+    "movie_idx": 8,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T12:14:23.982952Z"
+  },
+  "86": {
+    "title": "La La Land",
+    "movie_idx": 86,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:29.492372Z"
+  },
+  "158": {
+    "title": "Divergent",
+    "movie_idx": 158,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:31.208829Z"
+  },
+  "83": {
+    "title": "The Hangover",
+    "movie_idx": 83,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:32.748017Z"
+  },
+  "138": {
+    "title": "Edge of Tomorrow",
+    "movie_idx": 138,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:34.419632Z"
+  },
+  "3": {
+    "title": "Avatar",
+    "movie_idx": 3,
+    "preference": "rating",
+    "rating": 5,
+    "watched": true,
+    "ts": "2025-09-01T12:14:39.627621Z"
+  },
+  "40": {
+    "title": "Iron Man 2",
+    "movie_idx": 40,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:14:41.779530Z"
+  },
+  "28": {
+    "title": "Doctor Strange",
+    "movie_idx": 28,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:14:45.908407Z"
+  },
+  "31": {
+    "title": "The Hunger Games",
+    "movie_idx": 31,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:14:52.585426Z"
+  },
+  "67": {
+    "title": "The Revenant",
+    "movie_idx": 67,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:54.549490Z"
+  },
+  "88": {
+    "title": "Lucy",
+    "movie_idx": 88,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:56.357049Z"
+  },
+  "46": {
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "movie_idx": 46,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:14:58.271430Z"
+  },
+  "52": {
+    "title": "The Martian",
+    "movie_idx": 52,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-01T12:15:01.298039Z"
+  },
+  "144": {
+    "title": "Twilight",
+    "movie_idx": 144,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:03.199050Z"
+  },
+  "58": {
+    "title": "Logan",
+    "movie_idx": 58,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:05.109847Z"
+  },
+  "87": {
+    "title": "Dunkirk",
+    "movie_idx": 87,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:06.857028Z"
+  },
+  "114": {
+    "title": "Charlie and the Chocolate Factory",
+    "movie_idx": 114,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:15:09.256558Z"
+  },
+  "4": {
+    "title": "The Avengers",
+    "movie_idx": 4,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:57:04.853536Z"
+  },
+  "98": {
+    "title": "Saving Private Ryan",
+    "movie_idx": 98,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:16.458597Z"
+  },
+  "197": {
+    "title": "I, Robot",
+    "movie_idx": 197,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:18.057130Z"
+  },
+  "84": {
+    "title": "The Empire Strikes Back",
+    "movie_idx": 84,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:19.644850Z"
+  },
+  "184": {
+    "title": "American Beauty",
+    "movie_idx": 184,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:21.080660Z"
+  },
+  "263": {
+    "title": "Insurgent",
+    "movie_idx": 263,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:22.777164Z"
+  },
+  "162": {
+    "title": "X-Men: First Class",
+    "movie_idx": 162,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:15:24.544738Z"
+  },
+  "223": {
+    "title": "Now You See Me 2",
+    "movie_idx": 223,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:15:29.083354Z"
+  },
+  "42": {
+    "title": "Thor: Ragnarok",
+    "movie_idx": 42,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:15:59.230952Z"
+  },
+  "75": {
+    "title": "Deadpool 2",
+    "movie_idx": 75,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:53:42.818961Z"
+  },
+  "1571": {
+    "title": "Happy Gilmore",
+    "movie_idx": 1571,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:54:06.470804Z"
+  },
+  "163170": {
+    "title": "Happy Gilmore 2",
+    "movie_idx": 163170,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:54:19.065582Z"
+  },
+  "6": {
+    "title": "Avengers: Infinity War",
+    "movie_idx": 6,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:54:41.780808Z"
+  },
+  "37": {
+    "title": "Suicide Squad",
+    "movie_idx": 37,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:54:48.526350Z"
+  },
+  "7": {
+    "title": "Fight Club",
+    "movie_idx": 7,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:54:58.209794Z"
+  },
+  "19": {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "movie_idx": 19,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:55:00.757886Z"
+  },
+  "9": {
+    "title": "Pulp Fiction",
+    "movie_idx": 9,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T12:55:06.316747Z"
+  },
+  "108": {
+    "title": "World War Z",
+    "movie_idx": 108,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:55:10.166823Z"
+  },
+  "32": {
+    "title": "Spider-Man: Homecoming",
+    "movie_idx": 32,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:55:30.638750Z"
+  },
+  "159374": {
+    "title": "Black Mirror: White Christmas",
+    "movie_idx": 159374,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-01T12:56:18.809710Z"
+  },
+  "287555": {
+    "title": "Black Mirror: USS Callister: Into Infinity",
+    "movie_idx": 287555,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:56:35.957048Z"
+  },
+  "287706": {
+    "title": "Black Mirror: Plaything",
+    "movie_idx": 287706,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-01T12:56:47.817267Z"
+  },
+  "34": {
+    "title": "Guardians of the Galaxy Vol. 2",
+    "movie_idx": 34,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T12:57:36.029272Z"
+  },
+  "59": {
+    "title": "It",
+    "movie_idx": 59,
+    "preference": "rating",
+    "rating": 5,
+    "watched": true,
+    "ts": "2025-09-01T12:58:04.187906Z"
+  },
+  "266": {
+    "title": "Dune",
+    "movie_idx": 266,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:58:19.640622Z"
+  },
+  "531935": {
+    "title": "Dune: Part Two",
+    "movie_idx": 531935,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T12:58:42.700006Z"
+  },
+  "24": {
+    "title": "Captain America: Civil War",
+    "movie_idx": 24,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T12:59:17.857401Z"
+  },
+  "318": {
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "movie_idx": 318,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T13:10:28.652947Z"
+  },
+  "277": {
+    "title": "Black Widow",
+    "movie_idx": 277,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T13:11:02.511199Z"
+  },
+  "49": {
+    "title": "Wonder Woman",
+    "movie_idx": 49,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T13:11:44.662652Z"
+  },
+  "285": {
+    "title": "Venom: Let There Be Carnage",
+    "movie_idx": 285,
+    "preference": "rating",
+    "rating": 5,
+    "watched": true,
+    "ts": "2025-09-01T13:12:07.883864Z"
+  },
+  "289": {
+    "title": "Godzilla vs. Kong",
+    "movie_idx": 289,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T13:12:35.448057Z"
+  },
+  "188": {
+    "title": "Knives Out",
+    "movie_idx": 188,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-01T14:21:22.402319Z"
+  },
+  "371": {
+    "title": "Free Guy",
+    "movie_idx": 371,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-01T14:21:44.686782Z"
+  },
+  "68": {
+    "title": "Batman v Superman: Dawn of Justice",
+    "movie_idx": 68,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T14:22:04.057581Z"
+  },
+  "386": {
+    "title": "Eternals",
+    "movie_idx": 386,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T14:22:26.938005Z"
+  },
+  "297": {
+    "title": "Sonic the Hedgehog",
+    "movie_idx": 297,
+    "preference": "rating",
+    "rating": 5,
+    "watched": true,
+    "ts": "2025-09-01T14:22:49.391745Z"
+  },
+  "95": {
+    "title": "Venom",
+    "movie_idx": 95,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-01T14:23:17.486368Z"
+  },
+  "742": {
+    "title": "Bullet Train",
+    "movie_idx": 742,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-01T14:23:56.778738Z"
+  },
+  "145": {
+    "title": "Ant-Man and the Wasp",
+    "movie_idx": 145,
+    "preference": "rating",
+    "rating": 4,
+    "watched": true,
+    "ts": "2025-09-01T15:02:56.587651Z"
+  },
+  "253": {
+    "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+    "movie_idx": 253,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T15:03:23.987926Z"
+  },
+  "61": {
+    "title": "Fantastic Beasts and Where to Find Them",
+    "movie_idx": 61,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-01T15:03:57.172691Z"
+  },
+  "588": {
+    "title": "A Quiet Place Part II",
+    "movie_idx": 588,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-07T10:36:42.695749Z"
+  },
+  "1018": {
+    "title": "Morbius",
+    "movie_idx": 1018,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-07T10:36:56.786006Z"
+  },
+  "26": {
+    "title": "Iron Man 3",
+    "movie_idx": 26,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T10:24:06.958288Z"
+  },
+  "677": {
+    "title": "Jungle Cruise",
+    "movie_idx": 677,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T10:24:34.053974Z"
+  },
+  "872": {
+    "title": "The Black Phone",
+    "movie_idx": 872,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T10:25:28.667582Z"
+  },
+  "301": {
+    "title": "Shazam!",
+    "movie_idx": 301,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T12:48:48.382283Z"
+  },
+  "241596": {
+    "title": "Severance - Cold Harbor",
+    "movie_idx": 241596,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-22T09:28:42.282325Z"
+  },
+  "11": {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "movie_idx": 11,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T12:57:07.156904Z"
+  },
+  "72": {
+    "title": "Thor: The Dark World",
+    "movie_idx": 72,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T12:57:14.472297Z"
+  },
+  "13": {
+    "title": "Django Unchained",
+    "movie_idx": 13,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T12:57:29.817662Z"
+  },
+  "38": {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "movie_idx": 38,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T12:57:35.049755Z"
+  },
+  "14": {
+    "title": "The Shawshank Redemption",
+    "movie_idx": 14,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T12:57:39.902149Z"
+  },
+  "97": {
+    "title": "I Am Legend",
+    "movie_idx": 97,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-08T12:57:42.183590Z"
+  },
+  "15": {
+    "title": "Avengers: Endgame",
+    "movie_idx": 15,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T12:57:46.461688Z"
+  },
+  "63": {
+    "title": "Captain America: The Winter Soldier",
+    "movie_idx": 63,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-08T12:57:50.943418Z"
+  },
+  "153": {
+    "title": "Justice League",
+    "movie_idx": 153,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-10T13:44:12.138547Z"
+  },
+  "941": {
+    "title": "Ghostbusters: Afterlife",
+    "movie_idx": 941,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-10T14:02:23.151484Z"
+  },
+  "478": {
+    "title": "Jack Reacher",
+    "movie_idx": 478,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-22T09:26:46.602004Z"
+  },
+  "17": {
+    "title": "Titanic",
+    "movie_idx": 17,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-22T09:27:16.123046Z"
+  },
+  "33": {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "movie_idx": 33,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-22T09:27:20.250979Z"
+  },
+  "18": {
+    "title": "Joker",
+    "movie_idx": 18,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T09:27:31.311007Z"
+  },
+  "107": {
+    "title": "Ready Player One",
+    "movie_idx": 107,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T09:27:33.324105Z"
+  },
+  "310": {
+    "title": "The Bourne Identity",
+    "movie_idx": 310,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-22T10:53:23.250625Z"
+  },
+  "428": {
+    "title": "The Bourne Supremacy",
+    "movie_idx": 428,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-22T10:53:34.435515Z"
+  },
+  "1404": {
+    "title": "Tower Heist",
+    "movie_idx": 1404,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-22T10:59:44.247187Z"
+  },
+  "20": {
+    "title": "The Lord of the Rings: The Return of the King",
+    "movie_idx": 20,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:06.946020Z"
+  },
+  "48": {
+    "title": "Star Wars",
+    "movie_idx": 48,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:09.167169Z"
+  },
+  "21": {
+    "title": "Shutter Island",
+    "movie_idx": 21,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:16.861264Z"
+  },
+  "130": {
+    "title": "Sherlock Holmes",
+    "movie_idx": 130,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:20.144056Z"
+  },
+  "22": {
+    "title": "The Wolf of Wall Street",
+    "movie_idx": 22,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:24.553811Z"
+  },
+  "156": {
+    "title": "X-Men: Apocalypse",
+    "movie_idx": 156,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:26.168753Z"
+  },
+  "23": {
+    "title": "Avengers: Age of Ultron",
+    "movie_idx": 23,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:16:46.065831Z"
+  },
+  "35": {
+    "title": "The Lord of the Rings: The Two Towers",
+    "movie_idx": 35,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-22T11:12:31.155287Z"
+  },
+  "25": {
+    "title": "The Dark Knight Rises",
+    "movie_idx": 25,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-22T11:12:37.089042Z"
+  },
+  "200": {
+    "title": "Ocean's Eleven",
+    "movie_idx": 200,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-22T11:12:40.303684Z"
+  },
+  "27": {
+    "title": "Black Panther",
+    "movie_idx": 27,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-22T11:12:59.872954Z"
+  },
+  "1776": {
+    "title": "Stranger Than Fiction",
+    "movie_idx": 1776,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-27T20:51:22.837680Z"
+  },
+  "29": {
+    "title": "Mad Max: Fury Road",
+    "movie_idx": 29,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:12:54.095779Z"
+  },
+  "73": {
+    "title": "The Amazing Spider-Man",
+    "movie_idx": 73,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:12:57.616957Z"
+  },
+  "30": {
+    "title": "Inglourious Basterds",
+    "movie_idx": 30,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-28T18:13:03.272331Z"
+  },
+  "159": {
+    "title": "American Sniper",
+    "movie_idx": 159,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:07.050654Z"
+  },
+  "36": {
+    "title": "Captain America: The First Avenger",
+    "movie_idx": 36,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-28T18:13:12.165150Z"
+  },
+  "102": {
+    "title": "Return of the Jedi",
+    "movie_idx": 102,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:14.434468Z"
+  },
+  "41": {
+    "title": "Batman Begins",
+    "movie_idx": 41,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:18.854186Z"
+  },
+  "199": {
+    "title": "Rise of the Planet of the Apes",
+    "movie_idx": 199,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:21.666269Z"
+  },
+  "43": {
+    "title": "Jurassic World",
+    "movie_idx": 43,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:25.043905Z"
+  },
+  "315": {
+    "title": "xXx: Return of Xander Cage",
+    "movie_idx": 315,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:29.751450Z"
+  },
+  "44": {
+    "title": "Se7en",
+    "movie_idx": 44,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:33.359555Z"
+  },
+  "396": {
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "movie_idx": 396,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:35.733993Z"
+  },
+  "45": {
+    "title": "Harry Potter and the Goblet of Fire",
+    "movie_idx": 45,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-28T18:13:40.260994Z"
+  },
+  "212": {
+    "title": "Cast Away",
+    "movie_idx": 212,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-28T18:13:44.555608Z"
+  },
+  "47": {
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "movie_idx": 47,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-28T18:13:49.369552Z"
+  },
+  "64": {
+    "title": "Spider-Man",
+    "movie_idx": 64,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:52.990487Z"
+  },
+  "51": {
+    "title": "The Godfather",
+    "movie_idx": 51,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:57.440182Z"
+  },
+  "137": {
+    "title": "Men in Black",
+    "movie_idx": 137,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:13:59.735344Z"
+  },
+  "54": {
+    "title": "Star Wars: The Force Awakens",
+    "movie_idx": 54,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:14:03.927186Z"
+  },
+  "167": {
+    "title": "Terminator 2: Judgment Day",
+    "movie_idx": 167,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-28T18:14:06.589711Z"
+  },
+  "55": {
+    "title": "Spider-Man: No Way Home",
+    "movie_idx": 55,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-29T08:36:06.404939Z"
+  },
+  "112": {
+    "title": "Man of Steel",
+    "movie_idx": 112,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T08:36:09.656222Z"
+  },
+  "56": {
+    "title": "Harry Potter and the Order of the Phoenix",
+    "movie_idx": 56,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-29T08:36:14.404138Z"
+  },
+  "268": {
+    "title": "X2",
+    "movie_idx": 268,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T08:36:17.138667Z"
+  },
+  "57": {
+    "title": "Harry Potter and the Half-Blood Prince",
+    "movie_idx": 57,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-29T08:36:21.905352Z"
+  },
+  "173": {
+    "title": "Ted",
+    "movie_idx": 173,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T08:36:23.785870Z"
+  },
+  "253756": {
+    "title": "Black Mirror: B\u00eate Noire",
+    "movie_idx": 253756,
+    "preference": "rating",
+    "rating": 9,
+    "watched": true,
+    "ts": "2025-09-29T09:38:19.090050Z"
+  },
+  "60": {
+    "title": "John Wick",
+    "movie_idx": 60,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:05.198855Z"
+  },
+  "334": {
+    "title": "The Hangover Part III",
+    "movie_idx": 334,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:08.556074Z"
+  },
+  "62": {
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "movie_idx": 62,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-29T09:44:14.135680Z"
+  },
+  "260": {
+    "title": "Kingsman: The Golden Circle",
+    "movie_idx": 260,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:16.236286Z"
+  },
+  "66": {
+    "title": "The Hobbit: An Unexpected Journey",
+    "movie_idx": 66,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:32.074916Z"
+  },
+  "294": {
+    "title": "The Wolverine",
+    "movie_idx": 294,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:34.994384Z"
+  },
+  "70": {
+    "title": "The Truman Show",
+    "movie_idx": 70,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-29T09:44:41.317594Z"
+  },
+  "275": {
+    "title": "Star Trek",
+    "movie_idx": 275,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T09:44:44.029217Z"
+  },
+  "71": {
+    "title": "Arrival",
+    "movie_idx": 71,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-09-29T09:44:48.483889Z"
+  },
+  "308": {
+    "title": "Home Alone 2: Lost in New York",
+    "movie_idx": 308,
+    "preference": "rating",
+    "rating": 7,
+    "watched": true,
+    "ts": "2025-09-29T09:44:52.205927Z"
+  },
+  "74": {
+    "title": "Split",
+    "movie_idx": 74,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:53:49.928551Z"
+  },
+  "193": {
+    "title": "A Star Is Born",
+    "movie_idx": 193,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:53:51.734847Z"
+  },
+  "76": {
+    "title": "The Shining",
+    "movie_idx": 76,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:53:58.357297Z"
+  },
+  "288": {
+    "title": "The Matrix Revolutions",
+    "movie_idx": 288,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:54:01.378394Z"
+  },
+  "77": {
+    "title": "The Hunger Games: Catching Fire",
+    "movie_idx": 77,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-29T10:54:07.628374Z"
+  },
+  "224": {
+    "title": "Home Alone",
+    "movie_idx": 224,
+    "preference": "rating",
+    "rating": 6,
+    "watched": true,
+    "ts": "2025-09-29T10:54:11.443482Z"
+  },
+  "78": {
+    "title": "Get Out",
+    "movie_idx": 78,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:54:15.357470Z"
+  },
+  "242": {
+    "title": "X-Men Origins: Wolverine",
+    "movie_idx": 242,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-09-29T10:54:17.684739Z"
+  },
+  "79": {
+    "title": "The Imitation Game",
+    "movie_idx": 79,
+    "preference": "rating",
+    "rating": 8,
+    "watched": true,
+    "ts": "2025-10-08T12:10:44.444263Z"
+  },
+  "302": {
+    "title": "Fantastic Four",
+    "movie_idx": 302,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:10:48.197538Z"
+  },
+  "80": {
+    "title": "Bohemian Rhapsody",
+    "movie_idx": 80,
+    "preference": "maybe_like",
+    "rating": 8,
+    "watched": false,
+    "ts": "2025-10-08T12:11:00.764340Z"
+  },
+  "389": {
+    "title": "22 Jump Street",
+    "movie_idx": 389,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:03.400062Z"
+  },
+  "81": {
+    "title": "The Green Mile",
+    "movie_idx": 81,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:17.488612Z"
+  },
+  "280": {
+    "title": "Men in Black II",
+    "movie_idx": 280,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:20.391050Z"
+  },
+  "89": {
+    "title": "Jurassic Park",
+    "movie_idx": 89,
+    "preference": "rating",
+    "rating": 5,
+    "watched": true,
+    "ts": "2025-10-08T12:11:25.147663Z"
+  },
+  "215220": {
+    "title": "Shaparak Khorsandi: Shapchat!",
+    "movie_idx": 215220,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:29.465635Z"
+  },
+  "90": {
+    "title": "The Silence of the Lambs",
+    "movie_idx": 90,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:32.158952Z"
+  },
+  "562115": {
+    "title": "Super 8 Diary - 1987",
+    "movie_idx": 562115,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:33.727373Z"
+  },
+  "91": {
+    "title": "Beauty and the Beast",
+    "movie_idx": 91,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:41.402464Z"
+  },
+  "261880": {
+    "title": "Guilty Man TRICKS Police Officer",
+    "movie_idx": 261880,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:43.938651Z"
+  },
+  "92": {
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "movie_idx": 92,
+    "preference": "no_watch",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:47.347647Z"
+  },
+  "39271": {
+    "title": "Beyonc\u00e9: X10 - The Mrs. Carter Show World Tour",
+    "movie_idx": 39271,
+    "preference": "not_seen",
+    "rating": 0,
+    "watched": false,
+    "ts": "2025-10-08T12:11:50.600175Z"
+  }
+}

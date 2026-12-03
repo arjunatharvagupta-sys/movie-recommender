@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+*.log
+.env*
+
+# Several hundred MB — download from TMDB, see README
+TMDB_movie_dataset_v11.csv
+*.csv
